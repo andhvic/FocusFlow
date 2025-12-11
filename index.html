@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusFlow - Podomoro Timer Based</title>
+  </head>
+  <body>
+    <h1>FocusFlow</h1>
+
+    <div>
+      <label>Set Timer (Minutes):
+        <input type="number" id="timerInput" placeholder="25" />
+      </label>
+    </div>
+    <div>
+      <label>Set Break (Minutes):
+        <input type="number" id="breakInput" placeholder="5" />
+      </label>
+    </div>
+    <div>
+        <label>Long Break (Minutes):
+            <input type="number" id="longBreakInput" placeholder="15" />
+    </div>
+
+    <h1>Focus</h1>
+
+    <h2 id="timerDisplay">00:00</h2>
+
+    <div>
+      <button id="startButton">Start</button>
+      <button id="pauseButton">Pause</button>
+      <button id="resetButton">Reset</button>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="timer.js"></script>
+  </body>
+</html>
