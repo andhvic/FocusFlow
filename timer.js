@@ -26,3 +26,16 @@ function StartTimer(duration) {
     }
   }, 1000);
 }
+
+function PauseTimer() {
+  if (!isRunning) return;
+  clearInterval(timer);
+  isRunning = false;
+}
+
+function ResetTimer() {
+  clearInterval(timer);
+  timeLeft = 0;
+  isRunning = false;
+  UpdateTimerDisplay();
+}
